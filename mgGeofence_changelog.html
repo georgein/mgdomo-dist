@@ -1,0 +1,200 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Changelog MG Geofence</title><base href="https://georgein.github.io/mgdomo-dist/"><style>
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+body { font-family: "DejaVu Sans", sans-serif; font-size: 10.5pt; line-height: 1.5; color: #1c2a1e; }
+h1 { font-size: 20pt; color: #0b3d91; border-bottom: 2px solid #0b3d91; padding-bottom: 4px; }
+h2 { font-size: 14pt; color: #0b3d91; margin-top: 18px; page-break-after: avoid; }
+h3 { font-size: 12pt; color: #1c2a1e; page-break-after: avoid; }
+a { color: #0b3d91; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; background: #f2f4f2; padding: 0 3px; word-break: break-all; }
+pre { background: #f2f4f2; padding: 8px; white-space: pre-wrap; word-break: break-all; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0; page-break-inside: auto; }
+th, td { border: 1px solid #b8c4b8; padding: 4px 6px; vertical-align: top; text-align: left; }
+th { background: #eef6e9; }
+tr { page-break-inside: avoid; }
+img { max-width: 100%; page-break-inside: avoid; }
+.garde { border: 1px solid #9ccf9a; background: #eef6e9; padding: 10px 14px; margin-bottom: 16px; }
+.garde p { margin: 2px 0; }
+.bloc { font-size: 13pt; color: #a65b00; margin-top: 16px; }
+.toc td.nom { white-space: nowrap; font-weight: bold; }
+</style></head><body><h1 id="changelog-mg-geofence">Changelog MG Geofence</h1>
+<h2 id="v2-4-94-12-12-2026">v2.4.94 - 12/12/2026</h2>
+<ul>
+<li>Nouvelle installation : les sorties de démonstration sont de nouveau créées (elles échouaient depuis que le ressenti n'est plus enregistré).</li>
+</ul>
+<h2 id="v2-4-93-10-12-2026">v2.4.93 - 10/12/2026</h2>
+<ul>
+<li>Le ressenti d'une sortie n'est plus enregistré : il est calculé à l'affichage à partir des mesures du journal (température, humidité, vent, heure), pour toutes les sorties, anciennes comprises.</li>
+<li>Détails d'une sortie et graphique des températures : le ressenti affiché suit le réglage « Température utilisée » de MG Météo France (ressentiMG, ressenti Météo France ; rien en température brute).</li>
+</ul>
+<h2 id="v2-4-92-09-12-2026">v2.4.92 - 09/12/2026</h2>
+<ul>
+<li>Détails d'une sortie et graphique des températures : l'indice d'effort s'appelle désormais ressentiMG, comme dans MG Météo France (même calcul).</li>
+</ul>
+<h2 id="v2-4-91-08-12-2026">v2.4.91 - 08/12/2026</h2>
+<ul>
+<li>Carte, édition des points nommés : saisir le disque coloré autour d'un point le déplace maintenant ; avant, il faisait glisser la carte.</li>
+</ul>
+<h2 id="v2-4-90-07-12-2026">v2.4.90 - 07/12/2026</h2>
+<ul>
+<li>Tapis à plusieurs utilisateurs : l'annonce de départ est lue tout de suite à la dernière personne qui a marché, puis suit celle qui marche vraiment.</li>
+</ul>
+<h2 id="v2-4-88-06-12-2026">v2.4.88 - 06/12/2026</h2>
+<ul>
+<li>Tapis : vitesse et distance recalées avec le marcheur sur la bande (la bande ralentit sous le poids) ; les séances depuis le 7 novembre sont corrigées, environ 8 % de distance en moins.</li>
+<li>Tapis : bande arrêtée, la tuile affiche en tête les trois dernières séances (marcheur, date, parcours, distance, durée, pas, dénivelé) ; vitesse, distance et durée en direct reviennent dès que la bande tourne.</li>
+<li>Carte : à l'ouverture, le cadrage englobe de nouveau tous les utilisateurs ; une journée sans déplacement ne centre plus la carte sur un seul d'entre eux.</li>
+<li>Marche : deux vitesses aberrantes du GPS en pleine marche ne font plus croire à un trajet en voiture ; la sortie n'est plus coupée en deux ni amputée de son début et de sa fin.</li>
+</ul>
+<h2 id="v2-4-87-05-12-2026">v2.4.87 - 05/12/2026</h2>
+<ul>
+<li>Un nom de trace ou une note de ressenti contenant un accent grave (`) n'est plus perdu : l'action est enregistrée et ne laisse plus d'erreur dans le journal du serveur web.</li>
+</ul>
+<h2 id="v2-4-85-02-12-2026">v2.4.85 - 02/12/2026</h2>
+<ul>
+<li>La fin de chaque sortie est transmise à mgGarmin, qui signale par sa commande « Montre synchronisée » que les mesures de la montre sont attendues.</li>
+<li>La surveillance du téléphone muet passe à MG Domo, qui gère le téléphone : un seul message, envoyé à son utilisateur.</li>
+<li>Téléphone injoignable depuis 30 mn : la tuile affiche « Injoignable » à la place de la présence, et la présence indique l'heure du dernier contact.</li>
+<li>Au survol de la pastille « Injoignable » : depuis quand le téléphone se tait, et si le SMS et le mail de MG Domo sont partis (heure, prochain rappel).</li>
+<li>L'ancienneté du dernier contact du téléphone est arrondie et donnée en heures et minutes (« il y a 2 h 59 » au lieu de « il y a 2 h »).</li>
+</ul>
+<h2 id="v2-4-84-30-11-2026">v2.4.84 - 30/11/2026</h2>
+<ul>
+<li>Corrections mineures.</li>
+</ul>
+<h2 id="v2-4-83-28-11-2026">v2.4.83 - 28/11/2026</h2>
+<ul>
+<li>Ressenti : météo en 3 cases (trop chaud, froid, venteux ; l'humidité est déjà dans l'indice d'effort) au lieu des curseurs ; rien de coché = confortable, jamais repris de la sortie d'avant ; fins d'été trop chaudes reprises.</li>
+<li>Page des traces : colonnes Km effort, D+, Vitesse et Durée en mouvement (la distance passe dans les détails), toutes triables.</li>
+<li>Page des traces : un bouton Détails par sortie regroupe verrou, renommage et ressenti, avec les chiffres de la sortie, ceux de la montre (fréquence cardiaque, calories, Body Battery, temps par zone), la météo et le ressenti en clair.</li>
+<li>Tapis : la bande s'arrête quand le marcheur descend, même si le téléphone d'un autre marche ailleurs ; liste des parcours et curseur du volume utilisables pendant un parcours ; volume à 0 % = annonces muettes.</li>
+<li>Widget : en déplacement, la carte ne se recharge qu'une fois par minute (zoom gardé entre deux) ; météo d'une sortie gardée après sa fin ; graphiques : moyennes pesées par sortie ; synthèse : « 0 m » et « Moyenne » sous Poids.</li>
+</ul>
+<h2 id="v2-4-82-27-11-2026">v2.4.82 - 27/11/2026</h2>
+<ul>
+<li>Widget : la carte Google de l'itinéraire du téléphone jusqu'au domicile revient, en bas de la tuile de chaque utilisateur, dans un bloc « Affichage carte » repliable (choix retenu) ; elle suit la position en direct et remplit la tuile agrandie.</li>
+<li>Widget : le redimensionnement d'une tuile en mode édition se termine bien quand on relâche la souris au-dessus de la carte.</li>
+<li>Configuration : le réglage « Equipement présence » est retiré, la carte n'en a plus besoin.</li>
+</ul>
+<h2 id="v2-4-81-26-11-2026">v2.4.81 - 26/11/2026</h2>
+<ul>
+<li>Carte : un utilisateur immobile depuis minuit reste affiché par son icône, à sa dernière position, au lieu de disparaître jusqu'à son premier déplacement.</li>
+<li>Carte : le cadrage automatique se fait sur la trace du dernier utilisateur qui en a une ; un utilisateur resté immobile ne masque plus la trace d'un autre.</li>
+<li>Carte : centrer sur un utilisateur immobile rapproche la vue jusqu'à rendre son icône lisible.</li>
+</ul>
+<h2 id="v2-4-78-23-11-2026">v2.4.78 - 23/11/2026</h2>
+<ul>
+<li>Corrections mineures.</li>
+</ul>
+<h2 id="v2-4-77-22-11-2026">v2.4.77 - 22/11/2026</h2>
+<ul>
+<li>Widget : texte des boutons et des pastilles noir ou blanc selon le meilleur contraste, mêmes fonds dans les deux thèmes.</li>
+<li>Widgets : interrupteurs rouges actifs / verts inactifs, « Injoignable » orange, SMS bleu ; tapis rouge « En cours », vert « Prêt ».</li>
+<li>Ressenti : des valeurs proposées enregistrées sans modification ne sont plus réaffichées comme non enregistrées sur la carte.</li>
+<li>Ressenti : un seul bouton « Enregistrer » ; fermer la fenêtre n'ouvre plus de second écran de confirmation.</li>
+<li>Carte : une page déjà ouverte se recharge aussi quand la fenêtre de ressenti est mise à jour.</li>
+</ul>
+<h2 id="v2-4-73-20-11-2026">v2.4.73 - 20/11/2026</h2>
+<ul>
+<li>Widgets : un bloc déplié et la ligne du numéro de SMS se referment à l'entrée en mode édition (hauteur dépliée plus mémorisée) ; hauteur plus figée au minimum quand la tuile est masquée à son premier affichage.</li>
+<li>Aide : figures sans lieu ni photo personnels, fiche, configuration et recalcul aux écrans actuels ; réglages (dont le tapis), alerte SOS et widget décrits comme ils fonctionnent ; fond de carte choisi dans une liste.</li>
+<li>Carte : une mise à jour arrivée juste après une autre n'est plus perdue (la carte pouvait rester sur l'ancienne version jusqu'au changement suivant).</li>
+<li>Annonce d'approche : la même distance n'est plus annoncée deux fois de suite. Noms de lieux étrangers en français. Graphiques : vitesse en mouvement pondérée par le temps.</li>
+<li>Tapis : une vitesse sous le minimum du tapis est refusée avec un message. Agenda Google : un jeton expiré est renouvelé, une sortie en échec n'empêche plus l'envoi des suivantes.</li>
+</ul>
+<h2 id="v2-4-69-18-11-2026">v2.4.69 - 18/11/2026</h2>
+<ul>
+<li>Widgets du téléphone et du tapis : boutons d'action en relief et en couleur selon leur rôle, plus aucun gris ; le maintien en éveil en cours (Marche ou Arrêt) est marqué d'une coche.</li>
+<li>Tapis : arrêt pendant le retour au calme = parcours terminé ; « - » de la console mieux pris comme fin anticipée ; plus de consigne de montée pendant un ralentissement ; liste des parcours de JeedomConnect à jour d'elle-même.</li>
+<li>Carte : une sortie en cours ne disparaît plus environ 2 minutes (clôture puis suppression passagères) quand le téléphone envoie deux positions à moins de 3 secondes d'écart.</li>
+<li>Graphiques : un mois sans sortie vaut 0 pour les kilomètres, le dénivelé et les heures, et garde sa place sur l'axe (avant : la courbe reliait les mois voisins).</li>
+<li>Journal du plugin : il ne garde plus que les événements (départ, clôture, pauses, changements de classement), sans couleur ; les cases « Journal complet » et « Log en mode Debug » disparaissent de la page du plugin.</li>
+</ul>
+<h2 id="v2-4-63-17-11-2026">v2.4.63 - 17/11/2026</h2>
+<ul>
+<li>Tapis de marche : une séance n'est plus attribuée à une personne absente du domicile ni à deux personnes à la fois (elle va au téléphone qui compte le plus de pas) ; figée dès le lendemain, sa distance et sa pente ne se modifient plus.</li>
+<li>Page « Gestion des traces » : une liste en tête des colonnes Type et Zone choisit ce qui est affiché (Tout, Marche, Course, Vélo, Tapis de marche ; Tout ou une zone). À l'ouverture : le type du tracé courant, jamais le tapis.</li>
+<li>Message du réveil : la part « sur tapis » n'est plus annoncée à tort pour une personne sans séance de tapis. Widget : la tuile garde sa hauteur après un repli suivi d'un redimensionnement de la fenêtre.</li>
+<li>Tapis de marche : chaque tapis a sa fiche et un onglet Parcours ; échauffement et retour au calme se règlent par leur seule durée (montée jusqu'à la vitesse du cycle, descente jusqu'à l'arrêt) ; cycle annoncé (« Premier cycle »…).</li>
+<li>Tapis de marche : pendant le retour au calme, la bande n'est plus relancée après un arrêt ou un appui sur « - » ; sur la tuile, « Aucun parcours » désarme bien le parcours ; une vitesse laissée vide dans un parcours est refusée.</li>
+</ul>
+<h2 id="v2-4-58-16-11-2026">v2.4.58 - 16/11/2026</h2>
+<ul>
+<li>Widgets : la taille de tuile réglée à la main est respectée ; un repli ouvert agrandit la tuile le temps de la lecture, elle reprend ensuite sa hauteur mémorisée. La largeur des tuiles (présence, tapis) n'est plus forcée à 300 px.</li>
+</ul>
+<h2 id="v2-4-57-15-11-2026">v2.4.57 - 15/11/2026</h2>
+<ul>
+<li>Carte : pendant une sortie en cours, le drapeau rouge d'arrivée n'apparaît plus sur la position de l'utilisateur ; il ne s'affiche qu'une fois la sortie terminée.</li>
+</ul>
+<h2 id="v2-4-56-13-11-2026">v2.4.56 - 13/11/2026</h2>
+<ul>
+<li>Tapis de marche : pendant le retour au repos, un nouvel appui sur le bouton - de la console n'est plus annulé par le palier suivant, la descente repart de la vitesse de la bande.</li>
+</ul>
+<h2 id="v2-4-55-12-11-2026">v2.4.55 - 12/11/2026</h2>
+<ul>
+<li>Tapis de marche : un appui sur le bouton - de la console, à n'importe quel moment d'un parcours, envoie directement à sa dernière étape (retour au repos) puis arrête la bande ; le parcours compte comme terminé.</li>
+<li>Tapis de marche : la Marche japonaise livrée passe de 5 à 20 séries, on l'arrête quand on veut par le bouton -.</li>
+<li>Tapis de marche : la tuile rappelle que le bouton - de la console finit le parcours.</li>
+<li>Tapis de marche : une rampe peut s'écrire sans vitesse de départ (« 1m &gt;1,0 ») : elle part de la vitesse de la bande à cet instant ; la dernière étape de chaque parcours livré est écrite ainsi, le retour au repos part donc de la vitesse du moment.</li>
+</ul>
+<h2 id="v2-4-50-10-11-2026">v2.4.50 - 10/11/2026</h2>
+<ul>
+<li>Page des graphiques refaite : en-tête avec une case par personne et la durée (12 ou 24 mois, une année, tout), une carte par mesure avec son total ou sa moyenne et l'écart avec la période précédente, un seul grand graphique des mesures choisies (clic, Ctrl+clic), habillage sombre du graphique MG Domo ; choix retenus.</li>
+</ul>
+<h2 id="v2-4-48-09-11-2026">v2.4.48 - 09/11/2026</h2>
+<ul>
+<li>Widget : les icônes du bandeau du téléphone ouvrent la fenêtre d'historique MG Domo (et non plus celle de Jeedom) ; Ctrl+clic affiche toutes les icônes historisées ensemble.</li>
+<li>Tapis de marche : une étape d'un parcours peut être une rampe (« 2m 2,0&gt;3,5 » : de 2 à 3,5 km/h en 2 minutes, un dixième à la fois), annoncée une seule fois ; Désankylose l'utilise pour monter et redescendre en douceur.</li>
+<li>Tapis de marche : tous les parcours livrés commencent par une montée en rampe depuis 2 km/h et finissent par une descente en rampe jusqu'à 2 km/h, durées inchangées.</li>
+<li>Tapis de marche : le nom du parcours choisi n'est plus coupé en bas dans la liste de la tuile.</li>
+<li>Tapis de marche : le texte des parcours livrés est écrit dans le champ « Parcours du tapis » de la configuration, prêt à être modifié au lieu d'être recopié à la main.</li>
+<li>Tapis de marche : la tuile montre les étapes telles qu'elles sont écrites dans ce champ (« 1m 2,0 ; 3m 2,0&gt;3,0 … ») ; chaque parcours livré est décrit en clair : son but, la montée, le palier et le retour au repos.</li>
+</ul>
+<h2 id="v2-4-41-08-11-2026">v2.4.41 - 08/11/2026</h2>
+<ul>
+<li>Un utilisateur en mode Garmin a désormais sa page de synthèse et figure dans les graphiques, comme pour les autres utilisateurs ; autres corrections internes sans effet visible.</li>
+<li>Tapis de marche : nouveau réglage Puissance du tapis ; une puissance qui varie à chaque pas prouve qu'on marche, ce qui évite l'arrêt « personne sur le tapis » à basse vitesse, où le téléphone ne compte plus les pas.</li>
+<li>Tapis de marche : aucun parcours livré ne descend plus sous 2 km/h (Désankylose monte de 2 à 3 km/h et dure 8 min 30) et la descente de fin s'arrête à 2 km/h avant l'arrêt de la bande.</li>
+</ul>
+<h2 id="v2-4-40-07-11-2026">v2.4.40 - 07/11/2026</h2>
+<ul>
+<li>Carte : la borne du 1er kilomètre manquait quand un point GPS tombait pile à 1,000 km ; elle s'affiche désormais.</li>
+<li>Carte : un arrêt coupé par un point GPS isolé du téléphone n'affiche plus deux pauses au même endroit, mais une seule avec la durée totale.</li>
+<li>Carte : durées de pause arrondies à la minute, total de la sortie et seuil d'affichage compris (12,6 mn = 13 ; 1,7 mn passe un seuil de 2) ; une pause démarre dès l'arrêt des pas.</li>
+<li>Tapis de marche : après un parcours, il faut que la bande se soit arrêtée pour qu'un appui sur ON relance le parcours choisi  ; un faux départ (présence de moins de 2 min 30 ou moins de 100 pas) est annulé et retiré de la séance du jour.</li>
+<li>Tapis de marche : la durée de la séance du jour est le temps de marche seul, sans pause entre les parcours (vitesse globale réelle).</li>
+</ul>
+<h2 id="v2-4-39-06-11-2026">v2.4.39 - 06/11/2026</h2>
+<ul>
+<li>Tapis de marche : parcours livrés réécrits en vitesses réelles rondes (1,5 / 2,0 / 2,5…) ; la consigne envoyée au tapis en découle une seule fois, l'écran affiche un peu moins que la vitesse annoncée (étalonnage).</li>
+<li>Tapis de marche : pendant les longues étapes, le téléphone annonce les minutes écoulées (« 3 minutes ») à chaque minute pleine quand rien n'a été dit depuis 45 s et que rien n'est prévu dans les 45 s.</li>
+<li>Tapis de marche : un parcours plus rapide que le plafond du tapis, une répétition hors de 1 à 50 ou une durée mal écrite sont refusés avec la raison (et notés au journal) ; le résumé de la tuile affiche la pente correctement.</li>
+<li>Tapis de marche : le parcours choisi reste armé (chaque ON le lance, « Aucun parcours » le désarme, plus de bouton Activer) ; sans pas pendant 90 s, au départ ou en cours de parcours, la bande est arrêtée.</li>
+<li>Tapis de marche : titre de la séance « Tapis · Dérouillage ×4 · 0,86 km en 22 mn / 1602 pas / D+ 52 m / Km effort 1,4 km » (« interrompu », « 3 parcours divers ») ; pente manuelle : commande de pente vide.</li>
+</ul>
+<h2 id="v2-4-28-05-11-2026">v2.4.28 - 05/11/2026</h2>
+<ul>
+<li>Tapis de marche : parcours pilotés en vitesses réelles (dérouillage, désankylose, échauffement, marche japonaise, ou les vôtres) choisis et décrits sur une tuile, lancés par le bouton ON, annoncés ; un nouvel appui les annule.</li>
+<li>Tapis de marche : source Bluetooth (la séance compte si le tapis tourne et que le téléphone voit vos pas), distance et durée mesurées puis étalonnées, séance dans la bulle de la carte ; une case choisit s'il compte dans la Marche.</li>
+<li>Annonces vocales : plus d'annonce « 1 kilomètre » au départ en voiture juste après quelques pas ; les annonces des vraies marches sont inchangées.</li>
+<li>Fiabilité : météo, mesures du tapis, km en voiture et poids lus dans l'historique Jeedom par ses fonctions officielles ; tapis : ni pause entre deux séances du jour, ni séance ou distance fantôme après une coupure.</li>
+<li>Ressenti : une sortie non notée propose les notes de la précédente (et la pente du tapis), signalées non enregistrées jusqu'à leur validation ; tapis : champ Distance masqué s'il est mesuré, case non recopiée d'un équipement à l'autre.</li>
+</ul>
+<h2 id="v2-4-7-04-11-2026">v2.4.7 - 04/11/2026</h2>
+<ul>
+<li>Nouveau : tapis de marche à la maison, reconnu aux pas du téléphone en poche, une seule ligne par jour qui additionne tous les morceaux (case Tapis de marche de l'équipement).</li>
+<li>Tapis de marche : distance affichée par le tapis et pente du jour saisies dans la fenêtre Ressenti ; vitesse, dénivelé et km-effort calculés ; bouton Supprimer la séance.</li>
+<li>Tapis de marche : synthèse et graphiques propres, et compté dans ceux de la Marche.</li>
+</ul>
+<h2 id="v2-4-5-03-11-2026">v2.4.5 - 03/11/2026</h2>
+<ul>
+<li>Tuile : un clic sur la batterie, la charge, le réseau, le mode ne pas déranger ou le dernier contact du téléphone ouvre son historique, comme sur les autres commandes (Ctrl+clic : tous ensemble).</li>
+</ul>
+<h2 id="v2-4-4-02-11-2026">v2.4.4 - 02/11/2026</h2>
+<ul>
+<li>Aide en ligne : rendue par le moteur commun du socle mgDomo, même lecture que le PDF (paragraphes, listes numérotées, citations) ; les mots entre chevrons s'affichent correctement.</li>
+<li>Carte et page des traces : choisir une date passée ou cliquer sur une trace affiche la journée sans rien modifier aux sorties ni à leurs traces ; pour recalculer une journée, utilisez l'engrenage.</li>
+<li>Journal : consulter une date n'écrit qu'une ligne par utilisateur et revenir sur le jour courant ne réécrit plus la journée ; le journal garde plusieurs jours d'historique.</li>
+<li>Ressenti : effort et douleurs se notent de 0 à 10 sur des échelles classiques, sans comparaison à la sortie habituelle ; température et vent restent de 1 à 5 ; la position grise du curseur signifie « non notée », distincte de 0.</li>
+<li>Audit : consulter une date passée ne perturbe plus les annonces kilométriques ni le rattrapage Garmin du jour ; nom des sorties : un seul lieu retenu par point de trace ; point nommé : enregistrement protégé du double clic.</li>
+</ul></body></html>
