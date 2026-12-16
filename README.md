@@ -26,7 +26,7 @@ MG Domo, onglet **Plugins**, avec contrôle d'intégrité.
 
 - une archive par plugin (`<plugin>-<version>.tgz`) ;
 - `versions.json` : version, date et empreinte md5 de chaque archive, lu par MG Domo ;
-- `outils.json` et `outil-<nom>.tgz` : outils installables de l'onglet Bibliothèques (bouton Installer), avec leur empreinte md5 ;
+- `outils.json` et `outil-<nom>-<md5>.tgz` : outils installables de l'onglet Bibliothèques (bouton Installer) ; l'empreinte md5 est dans le nom, une archive neuve ne remplace jamais l'ancienne ;
 - `install_new_station_mgDomo.sh` : installation du socle sur une nouvelle box.
 
 ## Aide
