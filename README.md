@@ -13,7 +13,7 @@ chaque plugin (PDF consultables directement dans le navigateur).
 
 ## Installation
 
-Dans Jeedom (Réglages > Système > Administration > Administration Système), ou en SSH :
+Dans Jeedom (Réglages > Système > Configuration, onglet OS/DB, Administration Système), ou en SSH :
 
 ```
 curl -fsSL https://github.com/georgein/mgdomo-dist/releases/download/master/install_new_station_mgDomo.sh | sudo bash
