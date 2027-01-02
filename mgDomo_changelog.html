@@ -1,0 +1,224 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Changelog MG Domo</title><base href="https://georgein.github.io/mgdomo-dist/"><style>
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+body { font-family: "DejaVu Sans", sans-serif; font-size: 10.5pt; line-height: 1.5; color: #1c2a1e; }
+h1 { font-size: 20pt; color: #0b3d91; border-bottom: 2px solid #0b3d91; padding-bottom: 4px; }
+h2 { font-size: 14pt; color: #0b3d91; margin-top: 18px; page-break-after: avoid; }
+h3 { font-size: 12pt; color: #1c2a1e; page-break-after: avoid; }
+a { color: #0b3d91; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; background: #f2f4f2; padding: 0 3px; word-break: break-all; }
+pre { background: #f2f4f2; padding: 8px; white-space: pre-wrap; word-break: break-all; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0; page-break-inside: auto; }
+th, td { border: 1px solid #b8c4b8; padding: 4px 6px; vertical-align: top; text-align: left; }
+th { background: #eef6e9; }
+tr { page-break-inside: avoid; }
+img { max-width: 100%; page-break-inside: avoid; }
+.garde { border: 1px solid #9ccf9a; background: #eef6e9; padding: 10px 14px; margin-bottom: 16px; }
+.garde p { margin: 2px 0; }
+.bloc { font-size: 13pt; color: #a65b00; margin-top: 16px; }
+.toc td.nom { white-space: nowrap; font-weight: bold; }
+</style></head><body><h1 id="changelog-mg-domo">Changelog MG Domo</h1>
+<h2 id="v2-8-16-02-01-2027">v2.8.16 - 02/01/2027</h2>
+<ul>
+<li>Réseau privé : le DNS Jeedom (adresse publique de Jeedom) se ferme et se rouvre d'un bouton, pour de bon ou pour 30 minutes.</li>
+<li>DNS Jeedom fermé : MG Domo le rouvre seul si Tailscale ou un téléphone suivi a un problème, puis le referme 30 minutes après.</li>
+<li>Réseau privé : page réorganisée autour des deux chemins d'accès hors de la maison, Tailscale et DNS Jeedom.</li>
+<li>Réseau privé : bouton « Retirer de Tailscale » par appareil, qui ouvre sa fiche dans la console Tailscale.</li>
+<li>DNS Jeedom fermé : un compte Withings se relie par Tailscale, sans le rouvrir ; un clic sur ses boutons n'est plus refusé en début de minute.</li>
+</ul>
+<h2 id="v2-8-11-01-01-2027">v2.8.11 - 01/01/2027</h2>
+<ul>
+<li>Graphe d'historique : entre 1 et 100, une valeur s'affiche avec toutes les décimales de sa commande, si l'arrondi de celle-ci est de 3 ou plus.</li>
+<li>Graphe d'historique : les zéros inutiles en fin de valeur ne s'affichent plus (19.5 au lieu de 19.500).</li>
+<li>Santé : un plugin sans procédure de désinstallation n'est plus signalé en anomalie. Tuiles : plus d'ascenseur, ni à droite ni en bas, autour des compteurs, jauges et minuteries.</li>
+<li>Graphe d'historique : la valeur la plus haute de l'échelle s'affiche en entier.</li>
+<li>Première installation : plus de messages d'erreur quand une tâche périodique passe pendant la création du socle.</li>
+<li>Application 0.7.60 : hors de la maison, elle passe par Tailscale dès qu'il est connecté sur le téléphone ; l'adresse Internet de Jeedom reste en secours. Rien à régler.</li>
+<li>Réseau privé : la colonne « Passe par » montre le chemin du dernier contact de chaque téléphone (Maison, Tailscale ou Adresse Jeedom).</li>
+<li>Réseau privé : « Ajouter un appareil » ouvre un guide (installation, réglages à cocher) qui reconnaît le nouvel appareil et le contrôle.</li>
+<li>Réseau privé : avec un accès en lecture seule à la console Tailscale, l'onglet signale un appareil à approuver, une version en retard ou une route oubliée.</li>
+<li>Réseau privé : nouveau tableau des adresses ouvertes sur Internet, à compléter avec celles de vos services. Il ne bloque rien.</li>
+</ul>
+<h2 id="v2-8-3-31-12-2026">v2.8.3 - 31/12/2026</h2>
+<ul>
+<li>Corrections mineures.</li>
+</ul>
+<h2 id="v2-8-2-30-12-2026">v2.8.2 - 30/12/2026</h2>
+<ul>
+<li>Tuiles : les compteurs montrent de nouveau leur chiffre ; une puissance au-delà de 1000 W s'affiche en watts, aiguille comprise ; dans la barre de titre, l'icône de mise à jour est à la même hauteur que le nom.</li>
+<li>Alarme : la nuit s'arme aussi dans une maison vide, et se coupe quand on y rentre ; coupée à la main, celle de jour attend une présence pour se réarmer ; un départ juste après une arrivée verrouille bien la porte.</li>
+<li>Alertes : SMS et mails partent aussitôt, même si l'enceinte parle ; plus d'annonce en double ; la lampe prend la couleur des alertes restantes ; téléphone muet à batterie vide : le message dit de le recharger.</li>
+<li>Réveil : en retard de moins de 30 minutes, il part quand même, heure réglée à la main comprise ; Off et Musique Off sont respectés pendant l'annonce ; une sieste ne remet plus la maison en nuit.</li>
+<li>Application 0.7.59 : arrêt de la radio plus perdu ; « Bruit blanc + radio gardée ouverte » : la radio reprend sans se reconnecter ; elle transmet le dernier mouvement, une position approximative sans GPS et l'état des réglages de position.</li>
+</ul>
+<h2 id="v2-7-95-28-12-2026">v2.7.95 - 28/12/2026</h2>
+<ul>
+<li>Graphe d'historique : les valeurs inférieures à 0,1 s'affichent avec 5 décimales au plus, au lieu de 3, dans la limite de l'arrondi de la commande.</li>
+<li>Graphe d'historique : un bouton « + », à gauche du bouton bleu, ajoute au graphe une commande historisée de votre choix ; elle y reste jusqu'à la fermeture de la fenêtre.</li>
+<li>Arrivée : la serrure se déverrouille avant l'arrêt de l'alarme, sans attendre ses annonces, ses lumières et ses volets ; la porte s'ouvre une dizaine de secondes plus tôt.</li>
+<li>Arrivée alors que le salon est en nuit : l'alarme de nuit n'est plus armée aussitôt après l'arrêt de l'alarme ; elle le sera au prochain passage du salon en nuit.</li>
+<li>Passerelle SMS : son application est redémarrée chaque nuit à titre préventif, pour éviter l'arrêt constaté après plusieurs jours de marche ; heure réglable (paramètre partagé tel / relanceNuitHeure, 0 = jamais).</li>
+</ul>
+<h2 id="v2-7-94-27-12-2026">v2.7.94 - 27/12/2026</h2>
+<ul>
+<li>Réveil : musique coupée sur la tuile, le réveil est maintenant silencieux ; l'annonce vocale et la revue de presse sont coupées aussi, les volets s'ouvrent comme d'habitude.</li>
+<li>Réveil : le bouton Musique de la tuile affiche l'état en cours, « Musique » ou « Silencieux ».</li>
+</ul>
+<h2 id="v2-7-93-26-12-2026">v2.7.93 - 26/12/2026</h2>
+<ul>
+<li>Tuile « PC Windows » : le PC relit son état audio toutes les 10 secondes au lieu de le relire sans arrêt, ce qui le charge moins ; recopiez le nouveau mgAudio.ps1 sur le PC.</li>
+</ul>
+<h2 id="v2-7-93-25-12-2026">v2.7.93 - 25/12/2026</h2>
+<ul>
+<li>Sécurité : le dossier des images du plugin ne délivre plus que des images, tout autre type de fichier y est refusé.</li>
+</ul>
+<h2 id="v2-7-92-23-12-2026">v2.7.92 - 23/12/2026</h2>
+<ul>
+<li>Écrans : boutons Télécharger, Ouvrir, Ajouter colorés ; encarts « Reste à faire » et Tailscale ; confirmations dans Jeedom ; main au survol des tuiles ; export CSV tel qu'affiché ; graphe en variation sans point : « Aucun historique ».</li>
+<li>Onglets : la tuile Résumés passe en onglets aux noms un peu plus grands ; l'onglet ouvert est orange partout (titre et liseré), tuiles et pages des plugins MG ; l'onglet choisi au clavier est encadré.</li>
+<li>Réveil : agendas privés protégés ; boutons inactifs en mode édition ; fête non chômée plus fériée ; heure refusée pendant le réveil ; recalcul reporté après lui ; musique coupée ou relancée aussitôt ; annonce sans destinataire signalée.</li>
+<li>Fonctionnement : serrure verrouillée après 15 mn ; dépendances retentées toutes les 6 h ; échec Tailscale signalé ; rapports mieux anonymisés ; voix Haiku 5.5 ; lave-linge muet 6 h arrêté ; menu 2.1.61 (et Firefox) prudent hors domicile.</li>
+<li>Téléphones (appli 0.7.52) : marche suivie sans faux arrêts ; positions en retard gardées ; ordre vieux de 15 mn abandonné ; SMS longs comptés par partie ; bruit blanc relancé une fois puis arrêté ; jeton de notification renvoyé si perdu.</li>
+</ul>
+<h2 id="v2-7-89-22-12-2026">v2.7.89 - 22/12/2026</h2>
+<ul>
+<li>Tableaux (Panoptès, consommations, historique) : la ligne et la colonne survolées s'assombrissent au lieu de passer en bleu clair, chaque case garde sa couleur ; les bandes alternées restent régulières après un tri.</li>
+<li>Graphique à plusieurs courbes : une courbe masquée le reste au changement de réglage ou de période, une courbe seule n'est jamais masquée ; les options passent dans un menu, orange tant que Départ à 0 est coché.</li>
+<li>Téléphones (appli 0.7.41) : Wi-Fi du domicile plus perdu à tort ; volume retenu par enceinte ; un ordre par curseur ; écran de recherche refermé ; passerelle SMS muette signalée par mail à l'utilisateur principal.</li>
+<li>Widgets : volet sans effet au clic sur son pourcentage ; aucun scénario en édition ; une seule confirmation ; tuiles à jour au retour d'onglet ; enceinte arrêtée sur « Choisir... » ; lave-linge « Terminé » sans Pause.</li>
+<li>Réglages : commande suivie, preset utilisé protégé ; Désactiver un plugin confirmé ; adresse privée aux téléphones en 1 mn ; nuit dehors juste après une sieste ; diagnostic sans mot de passe ; complément dans la pièce de son appareil.</li>
+</ul>
+<h2 id="v2-7-88-21-12-2026">v2.7.88 - 21/12/2026</h2>
+<ul>
+<li>Classe mg : trois fonctions pour les plugins, qui contrôlent le type générique d'une commande à sa création.</li>
+<li>Chaque commande du socle, des téléphones, des compléments et des modules porte un type générique (présence, batterie, volume ; information ou action générique pour le reste).</li>
+<li>Onglet État Maison : le champ « Pas de nuit si » s'agrandit à la souris (poignée en bas à droite) pour relire une longue expression ; la touche Entrée n'y crée plus de retour à la ligne.</li>
+</ul>
+<h2 id="v2-7-85-20-12-2026">v2.7.85 - 20/12/2026</h2>
+<ul>
+<li>Coupure internet : le début de coupure n'est plus écrit deux fois dans la Timeline.</li>
+</ul>
+<h2 id="v2-7-85-19-12-2026">v2.7.85 - 19/12/2026</h2>
+<ul>
+<li>Onglet Plugins, sur la machine qui publie : « Dernière publication du master il y a ... » à côté du nombre de plugins, échec plus récent signalé en rouge, date exacte au survol.</li>
+</ul>
+<h2 id="v2-7-84-16-12-2026">v2.7.84 - 16/12/2026</h2>
+<ul>
+<li>Réveil : une sieste ou une relance ne remettent plus la maison « en nuit », pas de 2e sonnerie le même jour, agenda lu à l'heure locale (évènement de la veille plus annoncé) ; pages MG : barre d'onglets plus basse.</li>
+<li>Alertes : annonce « unique » jamais émise 2 fois, reformulation refusée si elle change un nombre, envoi sans destinataire signalé ; téléphones : réveil en échec dit « ECHEC », aide de la surveillance corrigée.</li>
+<li>Présence : coupure vue par le routeur seul = départ après 15 mn, alarme alors bien armée ; porte immobile depuis 7 jours bien comptée ; départ porte ouverte : serrure verrouillée à la fermeture même s'il reste quelqu'un.</li>
+<li>Sécurité : ni adresse privée ni rendez-vous au journal, plus de secrets masqués au diagnostic, QR et jeton refusés au compte d'intervention ; widgets : infobulle sûre, « Rétablir » confirmé ; État Maison désactivé signalé.</li>
+<li>Compléments : lave-linge avec le programme du cycle, champ Dire à une seule annonce, PC non relancé à sa sortie de veille ; Make master plus strict sur les secrets.</li>
+</ul>
+<h2 id="v2-7-83-15-12-2026">v2.7.83 - 15/12/2026</h2>
+<ul>
+<li>Pages des plugins MG : nouvelle barre d'onglets, l'onglet ouvert se détache comme un intercalaire (titre en gras, liseré bleu en haut, coin droit arrondi) devant les autres, sur fond vert ; l'onglet Aide de MG Domo n'est plus orange.</li>
+<li>Designs : le widget ouvert par une zone « Affichage au survol » se place selon le réglage Position de la zone et ne clignote plus pendant un chargement.</li>
+<li>Tuiles MG : leurs chargements de fond n'affichent plus le voile de chargement de Jeedom, qui couvrait l'écran et interceptait la souris un court instant.</li>
+<li>Téléphone muet : le SMS et le mail donnent l'heure du dernier contact et disent d'ignorer le message si le réseau est revenu (cas d'un passage sans couverture), sinon de redémarrer le téléphone.</li>
+</ul>
+<h2 id="v2-7-82-14-12-2026">v2.7.82 - 14/12/2026</h2>
+<ul>
+<li>Onglet Plugins : un bouton Aide, après Changelog, ouvre l'aide du plugin dans un nouvel onglet.</li>
+<li>Tuile Réveil : les flèches annulent l'heure réglée à la main et reviennent à l'heure calculée ; l'aide détaille les mots d'un jour de repos et les jours fériés.</li>
+<li>Réveil : un calcul fait le soir donne l'heure du lendemain selon les règles du lendemain (le vendredi soir, celle du samedi).</li>
+<li>Tuiles MG : même titre partout (demi-gras, à gauche) et mêmes icônes dans le même ordre, à la même taille : engrenage des réglages, « ? » d'aide, flèches de rafraîchissement.</li>
+<li>Tuiles des enceintes et du PC : Précédent, Suivant et les raccourcis sont bleus, Muet est vert tant que le son passe (rouge quand il est coupé) ; plus de bouton cliquable gris.</li>
+</ul>
+<h2 id="v2-7-79-13-12-2026">v2.7.79 - 13/12/2026</h2>
+<ul>
+<li>Gestion du jour : un mouvement la nuit fait repasser aussitôt le salon en soir ; « Pas de nuit si » accepte &lt; et &gt; ; la luminosité choisie doit avoir son historique activé.</li>
+<li>Réveil : le réglage « Lever Ne pas déranger » est retiré (MG Domo le levait de toute façon, quelques minutes plus tard) : « Ne pas déranger » se lève toujours à l'heure du réveil.</li>
+<li>Tuile Réveil : plus d'erreur ni de mémoire perdue quand la page se redessine ; l'heure de début de « Ne pas déranger » passe en orange si la plage dépasse 12 heures.</li>
+<li>Aide : le Réveil a son chapitre ; le PDF et l'onglet Aide reprennent les aides des modules et compléments ; l'onglet Aide présente ses réponses en tableau sur toute la largeur, une couleur par plugin.</li>
+<li>Écrans : la souris prend la forme d'une main au survol des boutons d'action des widgets ; le bandeau en tête des onglets des plugins mg* passe en carte, icône en tuile et nom en gras, lisible en thème clair comme en sombre.</li>
+</ul>
+<h2 id="v2-7-69-12-12-2026">v2.7.69 - 12/12/2026</h2>
+<ul>
+<li>Jour, soir et nuit sans scénario : MG Domo tient la nuit dehors et le moment dans la maison (luminosité de la pièce, sinon horloge), réglés dans État Maison, qui porte Nuit Ext et Nuit Salon ; plus d'erreur de position à l'installation.</li>
+<li>Réveil : unique, réglé dans son onglet (frise des étapes) ; tuile sans engrenage, avec « Ne pas déranger dès », en pastille orange si actif ; sans radio, plus d'arrêt à l'enceinte ; nouvelle station : Réveil et État Maison dans Maison.</li>
+<li>Page MG Domo : après un lien vers un onglet (Reste à faire, aide), un F5 ne ramène plus de force cet onglet ; onglets Réveil et État Maison sans défilement horizontal.</li>
+<li>Module Réveil : « Régler l'heure » utilisable dans un scénario (hh:mm) ; la tuile dit « Réveil de 08:00 passé » ; un bouton refusé revient à son état d'avant ; aides de l'heure de relance et de la fin précisées.</li>
+<li>Compléments : lave-linge, un départ différé n'est plus annoncé ni compté en marche avant le lavage (tuile « Programmé ») ; aides du PC Windows corrigées ; un @ d'une annonce Google est gardé ; Santé : données non reconnues en orange.</li>
+</ul>
+<h2 id="v2-7-57-11-12-2026">v2.7.57 - 11/12/2026</h2>
+<ul>
+<li>Tuile « PC Windows » : si l'appli HASS.Agent se ferme alors que le PC est allumé, MG Domo la relance dans les 10 minutes (service HASS.Agent Satellite requis) ; recopiez le nouveau mgAudio.ps1 sur le PC.</li>
+</ul>
+<h2 id="v2-7-55-10-12-2026">v2.7.55 - 10/12/2026</h2>
+<ul>
+<li>Graphes : les séparateurs verticaux sont plus visibles, à la même teinte que les lignes horizontales.</li>
+<li>Widgets de présence (« Mvmt » des résumés) : le nombre de détecteurs en détection s'affiche à côté de l'icône dès qu'il atteint 2, comme pour les portes.</li>
+<li>Module Résumés : l'onglet ouvert est maintenant orange (les autres restent bleus), pour le repérer d'un coup d'œil ; les pastilles de valeur prennent le même orange par défaut.</li>
+<li>Widgets : le temps écoulé sous l'icône ne s'efface plus quand l'horloge du PC retarde sur celle de Jeedom ; boutons et pastilles orange passent à un orange franc, plus lisible.</li>
+<li>Tuile « PC Windows » : pastille orange « Lecture arrêtée » quand le PC n'envoie plus son état (appli HASS.Agent arrêtée), bouton actualiser dans le titre, volume à 0 % traité comme muet ; recopiez le nouveau mgAudio.ps1 sur le PC.</li>
+</ul>
+<h2 id="v2-7-54-09-12-2026">v2.7.54 - 09/12/2026</h2>
+<ul>
+<li>Graphes : nouvelle case « Séparateurs » (cochée par défaut, mémorisée) : traits verticaux au rythme de la durée affichée, de 10 minutes sur une heure à un trait par mois sur une année ; ils suivent le zoom.</li>
+<li>Graphes : une courbe peut être mise en avant par le plugin qui ouvre le graphe (rouge, trait épais, au-dessus des autres) ; MG Météo France s'en sert pour la valeur retenue.</li>
+<li>Nouveau complément « PC Windows » (jMQTT, PC relié par l'appli HASS.Agent) : tuile avec PC allumé ou éteint, sortie audio sous des noms à votre goût, volume, muet, raccourcis jMQTT en option ; mise en place dans l'aide de la tuile.</li>
+<li>Compléments (lave-linge, enceintes Sonos et Google, PC Windows) : les réglages s'ouvrent par l'engrenage du titre, dans une petite fenêtre avec bouton Enregistrer ; les tuiles sont plus courtes, sans bloc à déplier.</li>
+<li>Compléments : l'équipement « (complément) » suit désormais le nom de son appareil d'origine ; renommez l'appareil, le complément est renommé dans les 5 minutes et les deux se suivent dans les listes.</li>
+</ul>
+<h2 id="v2-7-49-08-12-2026">v2.7.49 - 08/12/2026</h2>
+<ul>
+<li>Modules : nouvelle zone « Modules » dans l'onglet Plugins ; un module est une fonction complète (tuile, réglages, commandes) posée dans une pièce et retirée en un clic, sans scénario ; bloc « Modules » au contrôle de santé.</li>
+<li>Module Réveil : heure du réveil selon le jour (semaine, week-end, fériés, agenda, exception par jour), volets, radio, annonce vocale ; tout se règle sur la tuile et par son engrenage.</li>
+<li>Module Réveil : l'heure du prochain réveil est écrite dans une variable Jeedom (réglage d'installation), pour MG Volets, MG Lumières et MG Thermostat.</li>
+<li>Module Résumés : une tuile à onglets réunit les résumés de plusieurs pièces, choisies par l'engrenage ; en mode édition (Dashboard, vue ou design), les trois points de la tuile règlent les commandes de l'onglet affiché.</li>
+<li>Widgets : pour l'administrateur, un clic sur le titre ouvre la configuration de la commande (l'image garde l'historique) ; le titre donné à une commande secondaire s'affiche même si cette commande masque le sien.</li>
+</ul>
+<h2 id="v2-7-44-07-12-2026">v2.7.44 - 07/12/2026</h2>
+<ul>
+<li>Graphiques : la dernière valeur est prolongée en pointillés jusqu'à maintenant (ou jusqu'à la fin de la période choisie) ; la courbe ne s'arrête plus au dernier changement.</li>
+<li>Graphiques : la courbe part de la valeur en vigueur au début de la période ; une période sans changement affiche cette valeur au lieu de « Aucun historique ».</li>
+<li>Présence : un départ n'est retenu qu'après une minute ; une coupure Wi-Fi de quelques secondes du téléphone au domicile n'arme plus l'alarme et ne verrouille plus la porte.</li>
+<li>Téléphone muet : l'envoi du SMS et du mail « redémarrer le téléphone » est signalé dans le centre de messages ; il n'apparaît plus comme un avertissement au journal, rien n'étant à faire de votre côté.</li>
+</ul>
+<h2 id="v2-7-43-06-12-2026">v2.7.43 - 06/12/2026</h2>
+<ul>
+<li>Enceinte Google : la liste Radio de la tuile est classée par ordre alphabétique, vos radios perso rangées parmi les autres.</li>
+</ul>
+<h2 id="v2-7-42-05-12-2026">v2.7.42 - 05/12/2026</h2>
+<ul>
+<li>Alertes : une annonce unique (départ du lave-linge, fin sans rappel) n'est plus perdue quand une autre annonce vocale retient le traitement plus d'une minute ; elle part dès que possible.</li>
+<li>Tuiles des enceintes et du lave-linge : la tuile ne reste plus figée quand un champ ou une liste garde le curseur ; elle se remet à jour au bout d'une minute au plus.</li>
+<li>Lave-linge : « Couleur du voyant » sur Aucun n'allume plus la lampe à l'annonce du départ ; relancé pendant les rappels de fin, il les arrête et la fin suivante est bien annoncée.</li>
+<li>Compléments : un appareil désactivé n'est plus proposé à la pose ; un complément posé reste retirable, même plugin désinstallé ou désactivé ; un titre de radio ou de morceau ne peut plus servir à lancer une commande sur le serveur.</li>
+<li>Enceintes : une radio ou un son introuvable est signalé au lieu d'être tenu pour joué ; la radio reprise après une annonce est vérifiée ; la panne d'une enceinte n'empêche plus les SMS et mails du même message ; SONOS ne joue plus les sons.</li>
+</ul>
+<h2 id="v2-7-39-04-12-2026">v2.7.39 - 04/12/2026</h2>
+<ul>
+<li>Lave-linge Samsung (complément) : annonces de départ et de fin réglées dans la tuile (« Durée des rappels » : Aucun = une seule annonce de fin) ; commandes En marche, Programme, Heure de fin et Disponible pour vos scénarios.</li>
+<li>Compléments : bloc « Compléments » au contrôle de santé, chapitre dans l'aide, et un journal propre à chacun (lave-linge, enceintes), ouvert par son bouton dans la page de configuration de MG Domo.</li>
+<li>Nouveaux compléments « Enceinte Google » et « Enceinte Sonos » : une même tuile de lecteur (dernière radio et son logo ; volume, listes, « Dire », ↻, « (DEFAUT) » sur l'enceinte des annonces) ; la radio reprend après une annonce.</li>
+<li>Enceintes : vos scénarios lancent une radio ou un son, arrêtent, règlent le volume et lisent l'état par la classe mg, sans viser le plugin de l'enceinte ; nouveaux réglages « Volume au repos » et « Jingle des annonces ».</li>
+<li>Annonces vocales et sons : ils passent par le complément « Enceinte Google » (sans lui, refus et erreur au journal) ; MG Domo fabrique désormais la voix de toutes les annonces, Google et Sonos, avec la voix choisie dans ses paramètres.</li>
+</ul>
+<h2 id="v2-7-18-03-12-2026">v2.7.18 - 03/12/2026</h2>
+<ul>
+<li>Nouveau : les compléments pour plugins tiers. Onglet Plugins, tableau « Plugins tiers utilisés par l'écosystème mgDomo, si présents » : un bouton Poser / Retirer par appareil compatible ; le « ? » après chaque complément le décrit.</li>
+<li>Premier complément : la tuile du lave-linge Samsung de LocalThings, aux normes mgDomo ; posée, elle prend la place de la tuile du plugin, qui revient au retrait.</li>
+<li>Un plugin tiers pour lequel mgDomo a un complément figure dans ce tableau même non installé, avec un bouton « Voir sur le Market » (l'installation se fait depuis la fiche du Market).</li>
+</ul>
+<h2 id="v2-7-18-02-12-2026">v2.7.18 - 02/12/2026</h2>
+<ul>
+<li>Graphes : avec « Départ à 0 », toutes les courbes partagent la même échelle, même d'unités différentes (W et Wh) ; une courbe qui commence à zéro (solaire le matin) part bien de zéro au lieu de démarrer en dessous.</li>
+<li>Téléphone muet depuis 30 mn : son utilisateur reçoit un SMS et un mail lui demandant de le redémarrer, rappel toutes les 2 h ; la Timeline le signale, plus aucun mail aux autres. Les deux délais se règlent dans les paramètres (section tel).</li>
+<li>La tuile du téléphone passe « En retard » à 20 mn et « Injoignable » à 30 mn, au moment du SMS ; son dernier contact est arrondi, en heures et minutes (« il y a 2 h 59 », plus « 2 h »).</li>
+<li>Au survol de la pastille « Injoignable » : depuis quand le téléphone se tait, et si le SMS et le mail sont partis (heure, prochain rappel) ou retenus pendant « Ne pas déranger ».</li>
+<li>Passerelle SMS : nouveau bloc « Journal SMS » sur sa tuile, avec les 10 derniers SMS envoyés (heure, destinataire, texte) et leur sort : en attente, émis, reçu, non reçu ou échec ; le texte complet au survol.</li>
+</ul>
+<h2 id="v2-7-18-01-12-2026">v2.7.18 - 01/12/2026</h2>
+<ul>
+<li>Graphes : la bulle de valeurs se place à gauche du point lu (à droite si la place manque), en haut, sans cacher la courbe ; décimales adaptées à la grandeur, aussi sous le graphe (aucune au-delà de 100, jusqu'à trois sous 1).</li>
+<li>Graphes : un clic en dehors de la fenêtre la ferme (pas un clic sur une notification), le tableau de bord reste visible et utilisable ; rien ne s'ouvre en mode édition ; Ctrl+clic Lumières et Piscine : toutes les courbes.</li>
+<li>Graphes : nouvelle case « Départ à 0 » (courbes parties de zéro au bord gauche : compteurs cumulés comparés sur la période affichée, gain sous le graphe) ; « Jour » = 24 dernières heures ; point modifiable avec une virgule.</li>
+<li>Graphes : case « Lissé » (courbes arrondies, exclusive d'« Escalier ») et bouton d'export (plein écran, PNG, SVG, CSV) produit sur place, sans service extérieur, fichiers nommés d'après les commandes et la date.</li>
+<li>Graphes : le calendrier ne ferme plus la fenêtre et suit la période ; période d'un tableau respectée, celle de la tuile gardée ; « Mois » = mois entier ; min et max exacts ; navigation remplie ; barres depuis 0 ; textes non groupés.</li>
+</ul>
+<h2 id="v2-7-17-30-11-2026">v2.7.17 - 30/11/2026</h2>
+<ul>
+<li>Corrections mineures.</li>
+</ul></body></html>
